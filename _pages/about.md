@@ -9,11 +9,17 @@ redirect_from:
   - /about.html
 ---
 
-I am an Associate Professor of Finance at Aarhus University's School of Business and Social Sciences and a Research Fellow at the Danish Finance Institute (DFI). Before joining Aarhus, I was an Associate Professor at Kühne Logistics University in Hamburg. I completed my PhD at the University of Mannheim, where I also served as an Assistant Professor of Finance and Banking from 2012 to 2017. I was a visiting scholar at Duke University, Fuqua School of Business, and Aalto University, Helsinki.
+I am an Associate Professor of Finance at Aarhus University's School of Business and Social Sciences and a Research Fellow at the Danish Finance Institute (DFI). 
 
-My research spans Behavioral Finance, Household Finance, Experimental Economics, Sustainable Finance, and Digital Finance. I focus on how individual investors and financial professionals translate beliefs and preferences into investment behavior—investigating topics such as overconfidence, loss aversion, and analysts’ information processing. Recently, I have turned to imminent societal challenges such as digitalization and demographic change. This includes examining financial technology companies (FinTechs) and their interactions with customers.
+I sometimes suspect that we financial economists know more about how investors ought to think than about how they actually think. Much of my research is motivated by this discrepancy. I am particularly interested in the mental models investors have of financial markets: what they believe drives stock returns, what they perceive as risk, and how they think the two are related.
 
-I currently teach courses on Corporate Valuation and Behavioral Finance. In addition to Aarhus, I have taught at ALBA Graduate Business School Athens, KLU, the University of Mannheim, the University of Münster, the University of Cologne, and for the VHB. I also serve as an Associate Editor of the Journal of Behavioral and Experimental Finance.
+For many people, financial decisions are daunting or boring. This sounds like the sort of task we would happily offload to AI. But apparently, disliking a task and being willing to delegate it are two different things when our own money is at stake. I study how people respond to algorithmic advice, how they use robo-advisors, and what role generative AI might play in their financial decisions.
+
+In my research on sustainable investing, I am interested, among other things, in how much of an investment decision reflects the preferences and beliefs of the investor and how much reflects the design of the investment product or platform.
+
+Observing what investors do tells us only an incomplete story about what they think. Much of my research therefore combines data on investor behavior with surveys and experiments.
+
+I teach Corporate Valuation and Behavioral Finance at Aarhus University and serve as an Associate Editor of the Journal of Behavioral and Experimental Finance.
 <br>
 
 News
