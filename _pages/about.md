@@ -24,9 +24,11 @@ I teach Corporate Valuation and Behavioral Finance at Aarhus University and serv
 
 News
 =====
+<ul> <li> Our paper on <b>Beliefs about beta: upside participation and downside protection</b> got accepted by Management Science. The WP version can be found online <a href="https://ssrn.com/abstract=6923681">here</a> (30.09.2026)</li> 
+<li> After 7 editions my Master course on Corporate Valuation ended today with the last retake exam. About 1,000 students successfully completed the course over the years and hopefully retain something for their professional lives.</b> (18.08.2026) </li> 
+<!-- 
 <ul> <li> Our paper on <b>Beliefs about beta: upside participation and downside protection</b> got accepted by the Review of Finance and can be found online <a href="https://doi.org/10.1093/rof/rfaf028">here</a> (11.07.2025)</li> 
 <li> The Oxford Business Law Blog reports <a href="https://blogs.law.ox.ac.uk/oblb/blog-post/2025/03/nudging-investors-towards-sustainability-insights-field-experiment">here</a> on our paper about <b>Nudging Investors towards Sustainability</b> (12.03.2025) </li> 
-<!-- 
 <ul> <li> We have a new working paper out on <b>Nudging Investors towards Sustainability: A Field Experiment with a Robo-Advisor</b> that is available <a href="https://dx.doi.org/10.2139/ssrn.5051082">here</a> (10.12.2024) </li> 
 <li> Even before appearing online, the above paper won the INFINZ Prize for the Best Paper in Sustainable Investing (29.11.2024) </li> 
 <ul> <li> In a very strong field, I was able to snatch the victory in our AU finance section Minigolf tournament (27.06.2024)</li>
