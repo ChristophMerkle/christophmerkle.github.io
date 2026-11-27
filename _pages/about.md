@@ -24,7 +24,7 @@ I teach Corporate Valuation and Behavioral Finance at Aarhus University and serv
 
 News
 =====
-<ul> <li> Our paper on <b>Beliefs about beta: upside participation and downside protection</b> got accepted by Management Science. The WP version can be found online <a href="https://ssrn.com/abstract=6923681">here</a> (30.09.2026)</li> 
+<ul> <li> Our paper on <b>Defaulting Investors Toward Sustainability: A Field Experiment</b> got accepted by Management Science. The WP version can be found online <a href="https://ssrn.com/abstract=6923681">here</a> (30.09.2026)</li> 
 <li> After 7 editions my Master course on Corporate Valuation ended today with the last retake exam. About 1,000 students successfully completed the course over the years and hopefully retain something for their professional lives.</b> (18.08.2026) </li> 
 <!-- 
 <ul> <li> Our paper on <b>Beliefs about beta: upside participation and downside protection</b> got accepted by the Review of Finance and can be found online <a href="https://doi.org/10.1093/rof/rfaf028">here</a> (11.07.2025)</li> 
